@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/index.min.json">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsalmanbappi%2Fextensions-repo%2Fmain%2Findex.min.json&query=%24.length&label=Total%20Extensions&style=for-the-badge&color=7c3aed&logo=android" alt="Total Extensions" />
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgeojoshuaaquino-source%2FAnimRepo%2Fmain%2Findex.min.json&query=%24.length&label=Total%20Extensions&style=for-the-badge&color=7c3aed&logo=android" alt="Total Extensions" />
   </a>
   <a href="https://github.com/salmanbappi/sb-extensions-source/actions/workflows/build_push.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/salmanbappi/sb-extensions-source/build_push.yml?branch=master&label=CI%20Build&style=for-the-badge&logo=github-actions" alt="CI Build Status" />
@@ -17,7 +17,7 @@
 
 <p align="center">
   Community-maintained fork of SalmanBappi's extension repository. The catalog uses Extensions-lib v16 packages; Animiru v0.19.0+ supports this library version.<br>
-  Compiled, verified, cryptographically signed, and deployed automatically via remote GitHub Actions CI.
+  The original packages are signed upstream. This fork mirrors the catalog and APK/icon assets; it does not rebuild or re-sign them.
 </p>
 
 ---
@@ -43,7 +43,7 @@ Depending on your client, you can use any of the following endpoints:
 
 | Format / Target | URL |
 | :--- | :--- |
-| **Primary Index** | `https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/index.min.json` |
+| **Primary Index** | `https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/index.min.json` |
 | **Metadata Endpoint (`repo.json`)** | `https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/repo.json` |
 | **Web Catalog** | [GitHub repository](https://github.com/geojoshuaaquino-source/AnimRepo) |
 
@@ -52,7 +52,7 @@ Depending on your client, you can use any of the following endpoints:
 2. Navigate to **Settings** ➔ **Browse** ➔ **Extension repositories**.
 3. Tap **Add repository** (+ icon) and paste the Primary Index URL:
    ```text
-   https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/index.min.json
+   https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/index.min.json
    ```
 4. Head back to the **Extensions** tab to search, install, and update your sources.
 
