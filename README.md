@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  Community-maintained fork of SalmanBappi's extension repository. The catalog uses Extensions-lib v16 packages; Animiru v0.19.0+ includes support for this library version. This confirms API-level compatibility, not that every site's scraper and video host currently works.<br>
+  Community-maintained fork of SalmanBappi's extension repository. The published catalog currently lists 90 extensions. Eight APKs are temporarily withheld because their embedded signing-certificate fingerprint does not match this repository's pinned signing key. The catalog uses Extensions-lib v16 packages; Animiru v0.19.0+ includes support for this library version. This confirms API-level compatibility, not that every site's scraper and video host currently works.<br>
   The original packages are built and signed upstream. This fork mirrors the catalog and APK/icon assets; it does not rebuild, re-sign, or runtime-test them.
 </p>
 
@@ -46,6 +46,8 @@ Depending on your client, you can use any of the following endpoints:
 | **Primary Index** | `https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/index.min.json` |
 | **Metadata Endpoint (`repo.json`)** | `https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/repo.json` |
 | **Web Catalog** | [GitHub repository](https://github.com/geojoshuaaquino-source/AnimRepo) |
+
+**Audit report:** [AUDIT.md](./AUDIT.md)
 
 **Animiru v2 index:** `https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/index.v2.json`
 
