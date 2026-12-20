@@ -47,6 +47,8 @@ Depending on your client, you can use any of the following endpoints:
 | **Metadata Endpoint (`repo.json`)** | `https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/repo.json` |
 | **Web Catalog** | [GitHub repository](https://github.com/geojoshuaaquino-source/AnimRepo) |
 
+**Animiru v2 index:** `https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/index.v2.json`
+
 #### Instructions:
 1. Open **Animiru**, **AniZen**, or **Aniyomi**.
 2. Navigate to **Settings** ➔ **Browse** ➔ **Extension repositories**.
