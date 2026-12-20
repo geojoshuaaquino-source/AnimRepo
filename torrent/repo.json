@@ -1,0 +1,9 @@
+{
+  "index_v2": "https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/torrent/index.v2.json",
+  "meta": {
+    "name": "AnimRepo Torrent Extensions",
+    "shortName": "ART",
+    "website": "https://github.com/geojoshuaaquino-source/AnimRepo/tree/main/torrent",
+    "signingKeyFingerprint": "19e952958b2455f6aa679d651c05220f56eb14be0e47d64ec71b400a23da4977"
+  }
+}
