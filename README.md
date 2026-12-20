@@ -1,7 +1,7 @@
-# <p align="center">AniZen & Aniyomi Extension Repository</p>
+# <p align="center">Animiru / Aniyomi / AniZen Extension Repository</p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/index.min.json">
+  <a href="https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/index.min.json">
     <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsalmanbappi%2Fextensions-repo%2Fmain%2Findex.min.json&query=%24.length&label=Total%20Extensions&style=for-the-badge&color=7c3aed&logo=android" alt="Total Extensions" />
   </a>
   <a href="https://github.com/salmanbappi/sb-extensions-source/actions/workflows/build_push.yml">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  Official distribution repository for <b>AniZen</b> and <b>Aniyomi</b> custom extension packages.<br>
+  Community-maintained fork of SalmanBappi's extension repository. The catalog uses Extensions-lib v16 packages; Animiru v0.19.0+ supports this library version.<br>
   Compiled, verified, cryptographically signed, and deployed automatically via remote GitHub Actions CI.
 </p>
 
@@ -44,11 +44,11 @@ Depending on your client, you can use any of the following endpoints:
 | Format / Target | URL |
 | :--- | :--- |
 | **Primary Index** | `https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/index.min.json` |
-| **Metadata Endpoint (`repo.json`)** | `https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/repo.json` |
-| **Web Catalog** | [https://salmanbappi.github.io/extensions-repo/](https://salmanbappi.github.io/extensions-repo/) |
+| **Metadata Endpoint (`repo.json`)** | `https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/repo.json` |
+| **Web Catalog** | [GitHub repository](https://github.com/geojoshuaaquino-source/AnimRepo) |
 
 #### Instructions:
-1. Open **AniZen** or **Aniyomi**.
+1. Open **Animiru**, **AniZen**, or **Aniyomi**.
 2. Navigate to **Settings** ➔ **Browse** ➔ **Extension repositories**.
 3. Tap **Add repository** (+ icon) and paste the Primary Index URL:
    ```text
@@ -75,8 +75,8 @@ Need assistance, want to request an extension, or looking to report a broken sou
 | Specification | Value / Details |
 | :--- | :--- |
 | **Source Monorepo** | [salmanbappi/sb-extensions-source](https://github.com/salmanbappi/sb-extensions-source) |
-| **Distribution Repo** | [salmanbappi/extensions-repo](https://github.com/salmanbappi/extensions-repo) |
-| **API Architecture** | Extensions-lib API v16 baseline (Aniyomi v14–v17 & AniZen compatible) |
+| **Upstream Repo** | [salmanbappi/extensions-repo](https://github.com/salmanbappi/extensions-repo) |
+| **API Architecture** | Extensions-lib API v16 baseline; Animiru v0.19.0+ supports lib v16 |
 | **Languages Supported** | English (`en`), Bangla / BDIX (`bn`), Hindi (`hi`), Multi-language (`all`), Arabic (`ar`), Spanish (`es`) |
 | **Automation Engine** | Fully automated remote CI/CD via GitHub Actions (`build_push.yml`) |
 | **Signing Protocol** | Android APK v2/v3 scheme with SHA-256 trust pinning |
