@@ -1,316 +1,0 @@
-
-SalmanBappi ExtensionsSB@c7ebe223044970f2f9738f600dc25c180d3ed03994e088aaf5709338c57b93af"S
-2https://github.com/geojoshuaaquino-source/AnimRepohttps://discord.gg/G6g4vBmcXp™˘ù
-ﬂ
-Anidap-eu.kanade.tachiyomi.animeextension.all.anidapÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.anidap-v16.31.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.anidap.png"16(216.318J+¥ßÚÎﬁµûâAnidapall"https://anidap.lol
-˝
-Anikoto.eu.kanade.tachiyomi.animeextension.all.anikotoÎ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.anikoto-v16.87.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.anikoto.png"16(W216.878Jƒ∞†’Êº˝ƒWAnikotoall"https://anikototv.bz*https://anikototv.bz*https://anikototv.to*https://anikoto.cz*https://anikoto.me*https://anikoto.net*https://anikototv.se*https://anikototv.com
-‰
-Animex-eu.kanade.tachiyomi.animeextension.all.animexÎ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.animex-v16.1069.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.animex.png"16(≠216.10698J+°ßêÈ‚ﬂ¬ fAnimexall"https://animex.one
-Ó
-	Castle TV/eu.kanade.tachiyomi.animeextension.all.castletvÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.castletv-v16.12.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.castletv.png"16(216.128J1≥‡ñƒÎ π‚"	Castle TVall"https://api.hlowb.com
-Ô
-4KHDHub1eu.kanade.tachiyomi.animeextension.all.fourkhdhubÚ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.fourkhdhub-v16.17.apkÅhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.fourkhdhub.png"16(216.178J-∏–°ÅÉÏ–î,4KHDHuball"https://4khdhub.one
-Ÿ
-Lunar,eu.kanade.tachiyomi.animeextension.all.lunarÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.lunar-v16.33.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.lunar.png"16(!216.338J)Óô˛æŒ›ß¿wLunarall"https://lunarx.cz
-Ô
-Moviebox/eu.kanade.tachiyomi.animeextension.all.movieboxÔ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.moviebox-v16.1163.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.moviebox.png"16(ã	216.11638J.àûÕ÷ÇÛ§ÿ0MovieBoxall"https://moviebox.ph
-◊
-Nepu+eu.kanade.tachiyomi.animeextension.all.nepuÁ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.nepu-v16.1177.apk{https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.nepu.png"16(ô	216.11778J&èû∑Ä∞áëÙGNepuall"https://nepu.io
-Ú
-	NetMirror0eu.kanade.tachiyomi.animeextension.all.netmirrorÚ
-mhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.netmirror-v16.1103.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.netmirror.png"16(œ216.11038J,¶€ï⁄ª⁄‰»	NetMirrorall"https://net89.cc
-Ì
-NetMovie/eu.kanade.tachiyomi.animeextension.all.netmovieÏ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.netmovie-v16.8.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.netmovie.png"16(216.88J3“ñà®€ﬂ»›{NetMovieall"https://pc.netmovie.site
-Ï
-Seanime.eu.kanade.tachiyomi.animeextension.all.seanimeÎ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-all.seanime-v16.42.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.all.seanime.png"16(*216.428J4ßëÀÄ¨¢ΩóSeanimeall"https://graphql.anilist.co
-Í
-	WIT ANIME.eu.kanade.tachiyomi.animeextension.ar.witanimeÎ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-ar.witanime-v16.78.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.ar.witanime.png"16(N216.788J0¨™–™É”™ä|	WIT ANIMEar"https://witanime.site
-Ô
-AgniSYS-eu.kanade.tachiyomi.animeextension.bn.agnisysÏ
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.agnisys-v16.11018.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.agnisys.png"16(äV216.110188J3‡òëﬂ¿¿◊„=AgniSYSbn"http://182.252.81.180:8096
-¯
-
-Amader FTP/eu.kanade.tachiyomi.animeextension.bn.amaderftpÔ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.amaderftp-v16.1021.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.amaderftp.png"16(˝216.10218J5øÂ…çˇƒª®%
-Amader FTPbn"http://amaderftp.net:8096
-È
-Bas play-eu.kanade.tachiyomi.animeextension.bn.basplayÎ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.basplay-v16.1440.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.basplay.png"16(†216.14408J.áû∑Ä∞áëÙGBas playbn"http://103.87.212.46
-Û
-BDIX Live TV0eu.kanade.tachiyomi.animeextension.bn.bdixlivetvÔ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.bdixlivetv-v16.6.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.bdixlivetv.png"16(216.68J1æ» Ã˘íÓ€>BDIX Live TVbn"http://172.16.29.28
-¯
-
-Cineplexbd0eu.kanade.tachiyomi.animeextension.bn.cineplexbdÚ
-mhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.cineplexbd-v16.1070.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.cineplexbd.png"16(Æ216.10708J1àû∑Ä∞áëÙG
-Cineplexbdbn"http://cineplexbd.net
-Á
-Dflix+eu.kanade.tachiyomi.animeextension.bn.dflixÁ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.dflix-v16.1059.apk{https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.dflix.png"16(£216.10598J5Ñû∑Ä∞áëÙGDflixbn"https://dflix.discoveryftp.net
-¯
-DhakaFlix 20eu.kanade.tachiyomi.animeextension.bn.dhakaflix2Ú
-mhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.dhakaflix2-v16.1230.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.dhakaflix2.png"16(Œ	216.12308J0ÚΩÙ…·¥ÚÍ[DhakaFlix 2bn"http://172.16.50.10
-Ë
-Fanush,eu.kanade.tachiyomi.animeextension.bn.fanushÈ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.fanush-v16.1020.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.fanush.png"16(¸216.10208J2∂±Î•Ê≥ñ˛9Fanushbn"http://103.132.95.221:8096
-‹
-FM FTP+eu.kanade.tachiyomi.animeextension.bn.fmftpÁ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.fmftp-v16.1016.apk{https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.fmftp.png"16(¯216.10168J)Óü´Èãœª‰FM FTPbn"https://fmftp.net
-÷
-Fojik+eu.kanade.tachiyomi.animeextension.bn.fojikÂ
-fhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.fojik-v16.15.apk{https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.fojik.png"16(216.158J)ﬁÊ†ﬂ¯ÖÅËFojikbn"https://fojik.site
-‚
-FtpBd+eu.kanade.tachiyomi.animeextension.bn.ftpbdÁ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.ftpbd-v16.1355.apk{https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.ftpbd.png"16(À
-216.13558J0˛ûÓ…ó›»ùJFtpBdbn"https://server3.ftpbd.net
-‰
-ICC FTP,eu.kanade.tachiyomi.animeextension.bn.iccftpÈ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.iccftp-v16.1021.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.iccftp.png"16(˝216.10218J-ª∫£É·¿¿ñICC FTPbn"http://10.16.100.244
-Ò
-	InfoMedia/eu.kanade.tachiyomi.animeextension.bn.infomediaÔ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.infomedia-v16.1013.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.infomedia.png"16(ı216.10138J/ìÒ¨Ï‘¨Îñ2	InfoMediabn"http://103.225.94.27
-Ù
-Bijoy3eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy¯
-phttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.jellyfinbijoy-v16.1017.apkÉhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy.png"16(˘216.10178J)˚õ“óÑ…ÿ∏eBijoybn"http://10.20.30.50
-
-Live Sports0eu.kanade.tachiyomi.animeextension.bn.livesportsÔ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.livesports-v16.6.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.livesports.png"16(216.68J/∏ú›ÜêÑ‡∏rLive Sportsbn"http://10.20.30.40
-˙
-Mango Live TV1eu.kanade.tachiyomi.animeextension.bn.mangolivetvÒ
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.mangolivetv-v16.6.apkÅhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.mangolivetv.png"16(216.68J4æ»äπ„Ï§ùvMango Live TVbn"http://10.114.130.254
-˘
-	Nagordola/eu.kanade.tachiyomi.animeextension.bn.nagordolaÔ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.nagordola-v16.1034.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.nagordola.png"16(ä216.10348J7Öû∑Ä∞áëÙG	Nagordolabn"https://cdn.nagordola.com.bd
-
-	Nowhdtime/eu.kanade.tachiyomi.animeextension.bn.nowhdtimeÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.nowhdtime-v16.13.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.nowhdtime.png"16(216.138J3€ıÄ¡§√ë≠		Nowhdtimebn"https://nowhdtime.com.bd
-Ò
-RoarZone.eu.kanade.tachiyomi.animeextension.bn.roarzoneÌ
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.roarzone-v16.1025.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.roarzone.png"16(Å216.10258J3©¸®≤·“√≠#RoarZonebn"https://play.roarzone.net
-˜
-Roar zone tv0eu.kanade.tachiyomi.animeextension.bn.roarzonetvÔ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.roarzonetv-v16.6.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.roarzonetv.png"16(216.68J5…ßˇ˜≤ß ñRoar zone tvbn"https://tv.roarzone.net
-È
-Udvash,eu.kanade.tachiyomi.animeextension.bn.udvashÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-bn.udvash-v16.29.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.bn.udvash.png"16(216.298J8Üû∑Ä∞áëÙGUdvashbn" https://online.udvash-unmesh.com
-È
-AllAnime.eu.kanade.tachiyomi.animeextension.en.allanimeÎ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.allanime-v16.68.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.allanime.png"16(D216.688J0¢°ÿ∏÷πé≠AAllAnimeen"https://youtu-chan.com
-ﬁ
-AniChan-eu.kanade.tachiyomi.animeextension.en.anichanË
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anichan-v16.6.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anichan.png"16(216.68J+Æ“∆Ÿáß¯çAniChanen"https://anichan.to
-ﬂ
-Anigato-eu.kanade.tachiyomi.animeextension.en.anigatoË
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anigato-v16.5.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anigato.png"16(216.58J,ÔîÍòÌçÒÕNAnigatoen"https://anigato.lol
-‡
-Anikage-eu.kanade.tachiyomi.animeextension.en.anikageÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anikage-v16.12.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anikage.png"16(216.128J+ƒŸ≤âÎÃ≈Anikageen"https://anikage.cc
-‚
-Anikura-eu.kanade.tachiyomi.animeextension.en.anikuraÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anikura-v16.11.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anikura.png"16(216.118J-É∆∑ö¨¯‘àAnikuraen"https://anikura.club
-È
-AniLab,eu.kanade.tachiyomi.animeextension.en.anilabÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anilab-v16.20.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anilab.png"16(216.208J8Ôü¥§£Ω±ÄAniLaben" https://anilab2.amdapi.click/api
-Ë
-AniLight.eu.kanade.tachiyomi.animeextension.en.anilightÎ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anilight-v16.33.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anilight.png"16(!216.338J/°»ˇ£Ö¶≈ˆ*AniLighten"https://anilight.live
-˘
-AnimeHeaven1eu.kanade.tachiyomi.animeextension.en.animeheavenÚ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animeheaven-v16.11.apkÅhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animeheaven.png"16(216.118J3£‰Ÿçøè™˛sAnimeHeavenen"https://animeheaven.me
-Ç
-	AnimePahe/eu.kanade.tachiyomi.animeextension.en.animepaheÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animepahe-v16.89.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animepahe.png"16(Y216.898JEªò¨⁄°—˙ï	AnimePaheen"https://animepahe.pw*https://animepahe.pw
-Ò
-	AnimeSaga/eu.kanade.tachiyomi.animeextension.en.animesagaÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animesaga-v16.12.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animesaga.png"16(216.128J4π®íÒÜˆôÈ,	AnimeSagaen"https://www.animesaga.net
-Ï
-	Animesalt/eu.kanade.tachiyomi.animeextension.en.animesaltÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animesalt-v16.18.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animesalt.png"16(216.188J/˚Öß›ë∂ ‰"	AnimeSalten"https://animesalt.me
-Ï
-	AnimeSogo/eu.kanade.tachiyomi.animeextension.en.animesogoÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animesogo-v16.46.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animesogo.png"16(.216.468J/∑µß∏πÖπ≠u	AnimeSogoen"https://animesogo.to
-Å
-AnimeStream1eu.kanade.tachiyomi.animeextension.en.animestreamÚ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animestream-v16.29.apkÅhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animestream.png"16(216.298J;î˛Ù◊ä˙µƒ}AnimeStreamen"https://anime.uniquestream.net
-Ï
-	AnimeSuge/eu.kanade.tachiyomi.animeextension.en.animesugeÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animesuge-v16.34.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animesuge.png"16("216.348J/ˇ—∏æÿﬁ±ˆB	AnimeSugeen"https://animesuge.cz
-¸
-Animostream1eu.kanade.tachiyomi.animeextension.en.animostreamÒ
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animostream-v16.7.apkÅhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animostream.png"16(216.78J8€¸Éñ’∞˛†<Animostreamen"https://www.animostream.xyz
-Ä
-ANIMOTVSLASH2eu.kanade.tachiyomi.animeextension.en.animotvslashÙ
-mhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.animotvslash-v16.12.apkÇhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.animotvslash.png"16(216.128J6Ω∑Õˇä†Ùò+ANIMOTVSLASHen"https://animotvslash.org
-‡
-AniNeko-eu.kanade.tachiyomi.animeextension.en.aninekoÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anineko-v16.17.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anineko.png"16(216.178J+ÌÚüúπ»∏ÙAniNekoen"https://anineko.to
-“
-AniPM+eu.kanade.tachiyomi.animeextension.en.anipmÂ
-fhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anipm-v16.11.apk{https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anipm.png"16(216.118J%†Û…ÈùÑ˜û/AniPMen"https://ani.pm
-ô
-	AniSnatch/eu.kanade.tachiyomi.animeextension.en.anisnatchÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anisnatch-v16.33.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anisnatch.png"16(!216.338J\÷ÉØŒ◊ì∫?	AniSnatchen"https://anisnatch.cz*https://anisnatch.cz*https://anisnatch.top
-Í
-Anitummy-eu.kanade.tachiyomi.animeextension.en.anituskÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.anitusk-v16.35.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.anitusk.png"16(#216.358J4é≤∆ö»“ı¶IAnitummyen"https://miruro.anifake.com
-í
-AniWave (Unoriginal)-eu.kanade.tachiyomi.animeextension.en.aniwaveÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.aniwave-v16.47.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.aniwave.png"16(/216.478JPˆ„˚û®ô¢Í<AniWave (Unoriginal)en"https://animewave.to*https://animewave.to
-Û
-
-AV1Encodes0eu.kanade.tachiyomi.animeextension.en.av1encodes
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.av1encodes-v16.19.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.av1encodes.png"16(216.198J1˙˛‘‹’Ÿ–â
-AV1Encodesen"https://animealpha.cc
-Ÿ
-Bingr+eu.kanade.tachiyomi.animeextension.en.bingr‰
-ehttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.bingr-v16.8.apk{https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.bingr.png"16(216.88JSíÇ’Ì’µ™·UBingr (Anime)en"https://bingr.ac*https://bingr.ac*https://bingr.stJY¿Œ≥∆Êõµƒ'Bingr (Movies & TV)en"https://bingr.ac*https://bingr.ac*https://bingr.st
-å
-Chikianimation4eu.kanade.tachiyomi.animeextension.en.chikianimation¯
-ohttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.chikianimation-v16.10.apkÑhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.chikianimation.png"16(
-216.108J:ÂÒÛ∆¶±ê˛AChikianimationen"https://chikianimation.com
-‡
-Cinejoy-eu.kanade.tachiyomi.animeextension.en.cinejoyÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.cinejoy-v16.13.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.cinejoy.png"16(216.138J+á—ß ŸÓ‚ç0Cinejoyen"https://cinejoy.pk
-Û
-
-CinemaCity0eu.kanade.tachiyomi.animeextension.en.cinemacity
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.cinemacity-v16.21.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.cinemacity.png"16(216.218J1¯Ö•¶˛∂àæ"
-CinemaCityen"https://cinemacity.cc
-Ê
-Cinemaos.eu.kanade.tachiyomi.animeextension.en.cinemaosÍ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.cinemaos-v16.6.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.cinemaos.png"16(216.68J/óÅ÷ËÛÌüﬁoCinemaOSen"https://cinemaos.live
-Í
-	Dramanice/eu.kanade.tachiyomi.animeextension.en.dramaniceÏ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.dramanice-v16.6.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.dramanice.png"16(216.68J/æ¨ãü„éøüC	Dramaniceen"https://dramanice.cl
-ı
-	1MinDrama2eu.kanade.tachiyomi.animeextension.en.ext1mindramaÛ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.ext1mindrama-v16.6.apkÇhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.ext1mindrama.png"16(216.68J0Üúå™∂‹Í§	1MinDramaen"https://1mindrama.net
-ÿ
-FboxTV,eu.kanade.tachiyomi.animeextension.en.fboxtvÊ
-fhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.fboxtv-v16.5.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.fboxtv.png"16(216.58J)ˇ√∂éöËÇ∫wFboxTVen"https://fboxtv.bz
-⁄
-Flixer,eu.kanade.tachiyomi.animeextension.en.flixerÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.flixer-v16.12.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.flixer.png"16(216.128J)ä±†¢™´¸ﬂiFlixeren"https://flixer.gd
-ﬂ
-FlixHub-eu.kanade.tachiyomi.animeextension.en.flixhubË
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.flixhub-v16.8.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.flixhub.png"16(216.88J,…ø∞√ŒÄÏáIFlixHuben"https://flixhub.net
-‡
-Zanix/eu.kanade.tachiyomi.animeextension.en.fouranimoÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.fouranimo-v16.29.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.fouranimo.png"16(216.298J'¬¢èÉ≠°ÛÄyZanixen"https://zanix.tr
-Ì
-	Fullraces/eu.kanade.tachiyomi.animeextension.en.fullracesÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.fullraces-v16.12.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.fullraces.png"16(216.128J0âÕ˜‚ß¶¯÷?	Fullracesen"https://fullraces.com
-Ô
-	Gogoanime/eu.kanade.tachiyomi.animeextension.en.gogoanimeÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.gogoanime-v16.12.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.gogoanime.png"16(216.128J2ËãÚ´»Êïıa	Gogoanimeen"https://gogoanime.or.at
-ì
-Gotaku,eu.kanade.tachiyomi.animeextension.en.gotakuÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.gotaku-v16.14.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.gotaku.png"16(216.148Jb∆†´ó–Ô√äHGotakuen"https://gotaku.to*https://gotaku.to*https://gotaku.ch*https://gotaku.li
-Ó
-HiAnime (ms)/eu.kanade.tachiyomi.animeextension.en.hianimemsÏ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.hianimems-v16.8.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.hianimems.png"16(216.88J0¬¿´¿¨Åƒ¿ HiAnime (ms)en"https://hianime.ms
-‰
-Hianimes.eu.kanade.tachiyomi.animeextension.en.hianimesÍ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.hianimes-v16.5.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.hianimes.png"16(216.58J-Óó£äÂÅüóWHianimesen"https://hianimes.se
-„
-Itachi,eu.kanade.tachiyomi.animeextension.en.itachiÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.itachi-v16.15.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.itachi.png"16(216.158J2€Ô§Ω˙ººÒItachien"https://graphql.anilist.co
-‰
-	Miruro.tv,eu.kanade.tachiyomi.animeextension.en.miruroÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.miruro-v16.20.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.miruro.png"16(216.208J0€ö∫µ¶˛àÄ>	Miruro.tven"https://www.miruro.tv
-‡
-MKissa,eu.kanade.tachiyomi.animeextension.en.mkissaÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.mkissa-v16.77.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.mkissa.png"16(M216.778J/¢°ÿ∏÷πé≠AMKissaen"https://mkissa.to/anime
-µ
-Movies2Watch2eu.kanade.tachiyomi.animeextension.en.movies2watchÙ
-mhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.movies2watch-v16.17.apkÇhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.movies2watch.png"16(216.178Jk…≥˙ï¶¢ë¡UMovies2Watchen"https://movies2watchz.net*https://movies2watchz.net*https://movies2watch.vc
-Ô
-	MoviesMod/eu.kanade.tachiyomi.animeextension.en.moviesmodÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.moviesmod-v16.15.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.moviesmod.png"16(216.158J2Ò˘ä†˛˙π†'
-Movies Moden"https://moviesmod.free
-Ï
-	Moviewala/eu.kanade.tachiyomi.animeextension.en.moviewalaÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.moviewala-v16.15.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.moviewala.png"16(216.158J/È±¬˚éıÆ *	Moviewalaen"https://moviewala.tv
-
-	Myasiantv/eu.kanade.tachiyomi.animeextension.en.myasiantvÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.myasiantv-v16.11.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.myasiantv.png"16(216.118J3‚≠ùÊ«∂∂Î	MyAsianTVen"https://myasiantv.com.lv
-í
-1Shows.eu.kanade.tachiyomi.animeextension.en.oneshowsÎ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.oneshows-v16.20.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.oneshows.png"16(216.208J[„—µöìï®o1Showsen"https://www.1waves.gd*https://www.1waves.gd*https://www.1shows.bz
-ı
-OneTouch TV0eu.kanade.tachiyomi.animeextension.en.onetouchtvÔ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.onetouchtv-v16.9.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.onetouchtv.png"16(	216.98J4è·¸ óÕÀ¿@OneTouch TVen"https://api3.devcorp.me
-Â
-Pornhub-eu.kanade.tachiyomi.animeextension.en.pornhubÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.pornhub-v16.10.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.pornhub.png"16(
-216.108J0Çàˆ≤…≤üƒ,Pornhuben"https://www.pornhub.com
-ü
-Re:ANIME-eu.kanade.tachiyomi.animeextension.en.reanimeÈ
-hhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.reanime-v16.64.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.reanime.png"16(@216.648Jiˇ¶ôê˜”•ÕbRe:ANIMEen"https://reanime.cz*https://reanime.cz*https://reanime.bz*https://reanime.wtf
-⁄
-Senshi,eu.kanade.tachiyomi.animeextension.en.senshiÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.senshi-v16.15.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.senshi.png"16(216.158J)∞ˇÜ·≥„äÈSenshien"https://senshi.to
-≈
-	ShuttleTV/eu.kanade.tachiyomi.animeextension.en.shuttletvÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.shuttletv-v16.28.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.shuttletv.png"16(216.288Jáà‘ÊÊ•èÁ
-	ShuttleTVen"https://shuttletv.pk*https://shuttletv.pk*https://shuttletv.cr*https://shuttletv.ga*https://shuttletv.me
-·
-2Dhive.eu.kanade.tachiyomi.animeextension.en.twodhiveÎ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.twodhive-v16.11.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.twodhive.png"16(216.118J*»“Çˆ≠ïÜ—t2Dhiveen"https://2dhive.com
-¯
-
-Vegamovies0eu.kanade.tachiyomi.animeextension.en.vegamovies
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.vegamovies-v16.37.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.vegamovies.png"16(%216.378J6£–Œøß‹¡Ã|
-Vegamoviesen"https://vegamovies29.co.in
-˛
-Vidbox,eu.kanade.tachiyomi.animeextension.en.vidboxÊ
-fhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.vidbox-v16.6.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.vidbox.png"16(216.68JOËˇÿÂÈÖÜÜ~Vidboxen"https://vidbox.ac*https://vidbox.ac*https://vidbox.vc
-˘
-WatchAnimeZ1eu.kanade.tachiyomi.animeextension.en.watchanimezÚ
-lhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.watchanimez-v16.11.apkÅhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.watchanimez.png"16(216.118J3ı◊ï…›ﬁ“≥OWatchAnimeZen"https://watchanimez.me
-Ê
-Watchroo.eu.kanade.tachiyomi.animeextension.en.watchrooÎ
-ihttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.watchroo-v16.10.apk~https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.watchroo.png"16(
-216.108J-Ì“Ä¢◊·ædWatchrooen"https://watchroo.com
-Å
-XAnime,eu.kanade.tachiyomi.animeextension.en.xanimeÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.xanime-v16.10.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.xanime.png"16(
-216.108JPêâ¬“¥≠é£-XAnimeen"https://xanime.me*https://xanime.me*https://xanime.app
-€
-Zanora,eu.kanade.tachiyomi.animeextension.en.zanoraÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.zanora-v16.27.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.zanora.png"16(216.278J*≥äÜ—Œç¿‹XZanoraen"https://zanora.lol
-˙
-
-ZinkMovies0eu.kanade.tachiyomi.animeextension.en.zinkmovies
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.zinkmovies-v16.11.apkÄhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.zinkmovies.png"16(216.118J8¢»Æå∏Í¥N
-ZinkMoviesen"https://new2.zinkmovies.mobi
-ﬁ
-ZoroTv,eu.kanade.tachiyomi.animeextension.en.zorotvÁ
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-en.zorotv-v16.47.apk|https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.en.zorotv.png"16(/216.478J-ñ€÷®ãﬁ“ÃRZoroTven"https://www.zorotv.se
-ﬁ
-ReAnime-eu.kanade.tachiyomi.animeextension.es.reanimeË
-ghttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-es.reanime-v16.4.apk}https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.es.reanime.png"16(216.48J+Æ⁄À˜„√¸∑ReAnimees"https://reanime.to
-É
-DesiDubAnime2eu.kanade.tachiyomi.animeextension.hi.desidubanimeÙ
-mhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-hi.desidubanime-v16.20.apkÇhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.hi.desidubanime.png"16(216.208J9¢®ﬂ√‘˛√ÏwDesiDubAnimehi"https://www.desidubanime.me
-˜
-SubDubAnime1eu.kanade.tachiyomi.animeextension.hi.subdubanimeÒ
-khttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-hi.subdubanime-v16.8.apkÅhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.hi.subdubanime.png"16(216.88J3˘∫§¬â¥◊ÿcSubDubAnimehi"https://blakiteapi.xyz
-Ï
-	Toonhub4u/eu.kanade.tachiyomi.animeextension.hi.toonhub4uÌ
-jhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-hi.toonhub4u-v16.16.apkhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.hi.toonhub4u.png"16(216.168J/˘©˝ÒÖ„¥ˆG	Toonhub4uhi"https://toonhub4u.co
-ë
-WatchAnimeWorld5eu.kanade.tachiyomi.animeextension.hi.watchanimeworld˙
-phttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/apk/aniyomi-hi.watchanimeworld-v16.47.apkÖhttps://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/icon/eu.kanade.tachiyomi.animeextension.hi.watchanimeworld.png"16(/216.478J;˘É»ò¶áóúuWatchAnimeWorldhi"https://watchanimeworld.ro
