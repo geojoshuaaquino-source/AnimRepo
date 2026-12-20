@@ -104,3 +104,10 @@ The latest upstream source CI run on 2026-12-20 succeeded, but its build matrix 
 ## Result
 
 The repository structure and the 90 retained APKs pass the checks described above. Eight APKs are withheld for signing-key mismatch. Several source sites remain known-broken or network-restricted, and no claim is made that every retained extension works end to end.
+
+
+## Follow-up metadata corrections
+
+- The AllAnime catalog homepage was inconsistent with the source module's configured default: it pointed to `youtu-chan.com`, which currently serves gaming articles. The catalog's AllAnime homepage metadata now points to the source's configured default `https://allmanga.to/anime`. This updates the display/homepage field only; it does not alter the installed APK.
+- The v2 index was regenerated directly from the legacy catalog's string-valued source IDs and then converted to unquoted decimal literals. This preserves all 64-bit IDs exactly; parsing those IDs through JavaScript Number first would silently round them.
+- WIT ANIME issue #77 remains open, but upstream commits on December 17–18, 2026 changed source URL handling, 404 handling, Mega stream decryption, and HTTP 429 backoff. A v16.78 WIT ANIME release build completed successfully on December 18, 2026. This suggests the reported issue was actively addressed; actual playback remains untested here.
