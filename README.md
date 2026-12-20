@@ -1,4 +1,6 @@
-# <p align="center">Animiru / Aniyomi / AniZen Extension Repository</p>
+# <p align="center">AnimRepo</p>
+
+Community-maintained fork of [SalmanBappi Extensions](https://github.com/salmanbappi/extensions-repo) for Animiru, Aniyomi, and AniZen.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/geojoshuaaquino-source/AnimRepo/main/index.min.json">
