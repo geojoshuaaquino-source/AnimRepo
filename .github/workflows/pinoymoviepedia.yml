@@ -8,30 +8,16 @@ on:
       - ".github/workflows/pinoymoviepedia.yml"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: pinoymoviepedia-build
   cancel-in-progress: false
 
 jobs:
-  build:
+  compile-test:
     runs-on: ubuntu-24.04
     steps:
-      - name: Check signing secrets
-        env:
-          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
-          ALIAS: ${{ secrets.ALIAS }}
-          KEY_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: |
-          for name in SIGNING_KEY ALIAS KEY_STORE_PASSWORD KEY_PASSWORD; do
-            if [ -z "${!name}" ]; then
-              echo "::error::Missing GitHub Actions secret: $name"
-              exit 1
-            fi
-          done
-
       - name: Checkout repository
         uses: actions/checkout@v4
 
@@ -44,73 +30,36 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
 
-      - name: Install Android build tools
+      - name: Install Android SDK packages
         run: sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Download extension source
+      - name: Download upstream extension source
         run: |
           git clone --depth 1 --branch master https://github.com/salmanbappi/aniyomi-extensions.git extension-source
           cp pinoymoviepedia/patches/patch_source.py extension-source/patch_source.py
           cd extension-source
           python3 patch_source.py
-          rm patch_source.py
 
-      - name: Prepare signing key
-        env:
-          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
-        run: |
-          printf '%s' "$SIGNING_KEY" | base64 --decode > extension-source/signingkey.jks
-          chmod 600 extension-source/signingkey.jks
-          test -s extension-source/signingkey.jks
-
-      - name: Build extension
+      - name: Compile debug APK
         working-directory: extension-source
         env:
           CI: "true"
-          ALIAS: ${{ secrets.ALIAS }}
-          KEY_STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: ./gradlew --no-daemon :src:en:pinoymoviepedia:assembleRelease
+        run: ./gradlew --no-daemon :src:en:pinoymoviepedia:assembleDebug
 
-      - name: Verify APK signature
-        working-directory: extension-source
-        env:
-          EXPECTED_FINGERPRINT: "19e952958b2455f6aa679d651c05220f56eb14be0e47d64ec71b400a23da4977"
+      - name: Verify debug APK exists
         run: |
-          APK="$(find src/en/pinoymoviepedia/build/outputs/apk/release -name '*.apk' -print -quit)"
+          APK="$(find extension-source/src/en/pinoymoviepedia/build/outputs/apk/debug -name '*.apk' -print -quit)"
           test -n "$APK"
-          ACTUAL="$(${ANDROID_HOME}/build-tools/35.0.0/apksigner verify --print-certs "$APK" | awk -F': ' '/Signer #1 certificate SHA-256 digest:/{print tolower($2)}' | tr -d ':')"
-          if [ "$ACTUAL" != "$EXPECTED_FINGERPRINT" ]; then
-            echo "::error::APK signing fingerprint does not match repository metadata."
-            exit 1
-          fi
+          echo "Built debug APK: $APK"
+          ls -lh "$APK"
 
-      - name: Download source inspector
-        working-directory: extension-source
-        run: |
-          URL="$(curl -fsSL https://api.github.com/repos/komikku-app/aniyomi-extensions-inspector/releases/latest | python3 -c 'import json,sys; d=json.load(sys.stdin); print(next(a["browser_download_url"] for a in d["assets"] if a["name"].endswith(".jar")))')"
-          curl -fsSL "$URL" -o Inspector.jar
-          APK="$(find src/en/pinoymoviepedia/build/outputs/apk/release -name '*.apk' -print -quit)"
-          java -jar Inspector.jar "$APK" ../inspector-output.json ../inspector-tmp
-
-      - name: Generate isolated repository index
-        env:
-          REPO_SIGNING_FINGERPRINT: "19e952958b2455f6aa679d651c05220f56eb14be0e47d64ec71b400a23da4977"
-        run: |
-          python3 pinoymoviepedia/scripts/create_index.py
-          rm -f inspector-output.json
-
-      - name: Publish APK and index
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add pinoymoviepedia/apk pinoymoviepedia/icon pinoymoviepedia/index.v2.json pinoymoviepedia/index.min.json
-          if git diff --cached --quiet; then
-            echo "No repository changes to publish."
-          else
-            git commit -m "Publish PinoyMoviePedia extension"
-            git push
-          fi
+      - name: Upload debug APK for installation testing
+        uses: actions/upload-artifact@v4
+        with:
+          name: pinoymoviepedia-debug-apk
+          path: extension-source/src/en/pinoymoviepedia/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 7
