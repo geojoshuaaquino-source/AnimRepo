@@ -22,7 +22,7 @@ Add this repository metadata URL:
 
 The workflow clones `yuzono/anime-extensions`, builds only the five selected modules, verifies every APK against the signing fingerprint declared in this feed, downloads the corresponding upstream icons, generates the v1 and v2 indexes, and publishes the results to this directory.
 
-It reuses the signing secrets configured for the PinoyMoviePedia feed:
+The first build attempt stopped before compilation because these repository secrets were not present. Add them before rerunning the workflow:
 
 - `SIGNING_KEY`
 - `ALIAS`
